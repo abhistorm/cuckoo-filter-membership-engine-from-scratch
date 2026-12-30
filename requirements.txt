@@ -1,0 +1,3 @@
+# Core engine: Python 3.10+ standard library only.
+# The benchmark plotting script additionally uses:
+matplotlib>=3.5

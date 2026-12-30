@@ -1,0 +1,220 @@
+{
+  "head_to_head": {
+    "n_members": 60000,
+    "n_non_member_queries": 50000,
+    "configs": [
+      {
+        "structure": "cuckoo-f8",
+        "fingerprint_bits": 8,
+        "inserted": 60000,
+        "insert_success_rate": 1.0,
+        "load_factor": 0.9155,
+        "bits_per_element": 8.738,
+        "measured_fpr": 0.02932,
+        "theoretical_fpr": 0.03125,
+        "insert_ops_per_sec": 139914,
+        "lookup_hit_ops_per_sec": 161765,
+        "lookup_miss_ops_per_sec": 117724,
+        "delete_ops_per_sec": 72615,
+        "delete_supported": true,
+        "total_kicks": 27171,
+        "false_negatives": 0
+      },
+      {
+        "structure": "bloom-matched-f8",
+        "num_hashes": 5,
+        "inserted": 60000,
+        "insert_success_rate": 1.0,
+        "bits_per_element": 7.213,
+        "measured_fpr": 0.03132,
+        "theoretical_fpr": 0.0312498779518747,
+        "insert_ops_per_sec": 103326,
+        "lookup_hit_ops_per_sec": 105547,
+        "lookup_miss_ops_per_sec": 82329,
+        "delete_ops_per_sec": null,
+        "delete_supported": false,
+        "false_negatives": 0
+      },
+      {
+        "structure": "cuckoo-f12",
+        "fingerprint_bits": 12,
+        "inserted": 60000,
+        "insert_success_rate": 1.0,
+        "load_factor": 0.9155,
+        "bits_per_element": 13.107,
+        "measured_fpr": 0.00192,
+        "theoretical_fpr": 0.001953125,
+        "insert_ops_per_sec": 53353,
+        "lookup_hit_ops_per_sec": 74623,
+        "lookup_miss_ops_per_sec": 103797,
+        "delete_ops_per_sec": 103495,
+        "delete_supported": true,
+        "total_kicks": 25743,
+        "false_negatives": 0
+      },
+      {
+        "structure": "bloom-matched-f12",
+        "num_hashes": 9,
+        "inserted": 60000,
+        "insert_success_rate": 1.0,
+        "bits_per_element": 12.984,
+        "measured_fpr": 0.0021,
+        "theoretical_fpr": 0.0019531143975352607,
+        "insert_ops_per_sec": 79110,
+        "lookup_hit_ops_per_sec": 96683,
+        "lookup_miss_ops_per_sec": 125045,
+        "delete_ops_per_sec": null,
+        "delete_supported": false,
+        "false_negatives": 0
+      },
+      {
+        "structure": "cuckoo-f16",
+        "fingerprint_bits": 16,
+        "inserted": 60000,
+        "insert_success_rate": 1.0,
+        "load_factor": 0.9155,
+        "bits_per_element": 17.476,
+        "measured_fpr": 0.00016,
+        "theoretical_fpr": 0.0001220703125,
+        "insert_ops_per_sec": 96535,
+        "lookup_hit_ops_per_sec": 70261,
+        "lookup_miss_ops_per_sec": 60367,
+        "delete_ops_per_sec": 52729,
+        "delete_supported": true,
+        "total_kicks": 26405,
+        "false_negatives": 0
+      },
+      {
+        "structure": "bloom-matched-f16",
+        "num_hashes": 13,
+        "inserted": 60000,
+        "insert_success_rate": 1.0,
+        "bits_per_element": 18.755,
+        "measured_fpr": 8e-05,
+        "theoretical_fpr": 0.00012206946394269195,
+        "insert_ops_per_sec": 49758,
+        "lookup_hit_ops_per_sec": 37847,
+        "lookup_miss_ops_per_sec": 55751,
+        "delete_ops_per_sec": null,
+        "delete_supported": false,
+        "false_negatives": 0
+      },
+      {
+        "structure": "python-set-exact",
+        "inserted": 60000,
+        "insert_success_rate": 1.0,
+        "bits_per_element": 791.6,
+        "measured_fpr": 0.0,
+        "theoretical_fpr": 0.0,
+        "insert_ops_per_sec": 4546868,
+        "lookup_hit_ops_per_sec": 10313104,
+        "lookup_miss_ops_per_sec": 9059245,
+        "delete_ops_per_sec": 3769684,
+        "delete_supported": true,
+        "false_negatives": 0,
+        "memory_bytes_estimate": 5937368
+      }
+    ]
+  },
+  "load_factor_sweep_f12": [
+    {
+      "target_load": 0.3,
+      "actual_load": 0.3,
+      "count": 19660,
+      "batch_insert_success_rate": 1.0,
+      "measured_fpr": 0.00055,
+      "theoretical_fpr": 0.001953125,
+      "total_kicks": 5
+    },
+    {
+      "target_load": 0.5,
+      "actual_load": 0.5,
+      "count": 32768,
+      "batch_insert_success_rate": 1.0,
+      "measured_fpr": 0.001,
+      "theoretical_fpr": 0.001953125,
+      "total_kicks": 138
+    },
+    {
+      "target_load": 0.7,
+      "actual_load": 0.7,
+      "count": 45875,
+      "batch_insert_success_rate": 1.0,
+      "measured_fpr": 0.0013,
+      "theoretical_fpr": 0.001953125,
+      "total_kicks": 1786
+    },
+    {
+      "target_load": 0.8,
+      "actual_load": 0.8,
+      "count": 52428,
+      "batch_insert_success_rate": 1.0,
+      "measured_fpr": 0.0016,
+      "theoretical_fpr": 0.001953125,
+      "total_kicks": 5671
+    },
+    {
+      "target_load": 0.85,
+      "actual_load": 0.85,
+      "count": 55705,
+      "batch_insert_success_rate": 1.0,
+      "measured_fpr": 0.00165,
+      "theoretical_fpr": 0.001953125,
+      "total_kicks": 10039
+    },
+    {
+      "target_load": 0.9,
+      "actual_load": 0.9,
+      "count": 58982,
+      "batch_insert_success_rate": 1.0,
+      "measured_fpr": 0.00165,
+      "theoretical_fpr": 0.001953125,
+      "total_kicks": 20152
+    },
+    {
+      "target_load": 0.93,
+      "actual_load": 0.93,
+      "count": 60948,
+      "batch_insert_success_rate": 1.0,
+      "measured_fpr": 0.0017,
+      "theoretical_fpr": 0.001953125,
+      "total_kicks": 34178
+    },
+    {
+      "target_load": 0.95,
+      "actual_load": 0.95,
+      "count": 62259,
+      "batch_insert_success_rate": 1.0,
+      "measured_fpr": 0.0017,
+      "theoretical_fpr": 0.001953125,
+      "total_kicks": 55826
+    },
+    {
+      "target_load": 0.97,
+      "actual_load": 0.97,
+      "count": 63569,
+      "batch_insert_success_rate": 0.9931766489764974,
+      "measured_fpr": 0.00175,
+      "theoretical_fpr": 0.001953125,
+      "total_kicks": 138449
+    }
+  ],
+  "scalable_growth": {
+    "inserted": 100000,
+    "layers": 7,
+    "layer_loads": [
+      0.9717,
+      0.9688,
+      0.9744,
+      0.9716,
+      0.9648,
+      0.9688,
+      0.5725
+    ],
+    "false_negatives": 0,
+    "measured_fpr": 0.0036,
+    "theoretical_fpr": 0.0040283203125,
+    "bits_per_element": 20.541,
+    "insert_ops_per_sec": 35602
+  }
+}
